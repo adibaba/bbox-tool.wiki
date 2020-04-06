@@ -13,3 +13,4 @@
   * https://github.com/openlayers/openlayers/blob/release-2.13/examples/overviewmap.html
   * https://github.com/openlayers/openlayers/blob/release-2.13/examples/osm.html
 * Coordinates Germany: https://www.openstreetmap.org/relation/51477#map=7/51.279/9.536
+* Added class hidden to div with id info-border
